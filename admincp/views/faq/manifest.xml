@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="cats">
+        <controller file="faq.class.php">Faq</controller>
+        <view file="faq.cats.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_FAQ_CAT_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="faq_data" id='id'>
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+    <module name="profiles">
+        <controller file="faq.class.php">Faq</controller>
+        <view file="faq.profiles.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_FAQ_PRO_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="faq_data" id='id'>
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+    <module name="default">
+        <controller file="faq.class.php">Faq</controller>
+        <view file="faq.questions.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_FAQ_QA_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="faq_questions" id='id'>
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+</modules>

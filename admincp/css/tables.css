@@ -1,0 +1,28 @@
+/* tables */
+
+img.table-icon{
+	max-width: 20px !important; 
+	max-height: 20px !important;
+}
+
+.table th{
+	font-weight: normal;
+	text-transform: uppercase;
+}
+
+.table td{
+	font-size: 1em !important;
+}
+
+ul.pagination{
+	font-size: 12px !important;
+}
+
+li.page-item a.page-link{
+	color: #252925 !important;
+}
+
+li.page-item.active a.page-link{
+	background-color: #252925 !important;
+	color: #fff !important;
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="pages.class.php">Pages</controller>
+        <view file="pages.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_PAGES_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" action="add" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="cnt_pages" id='id'>
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" action="add" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+            <section name="testgrapes" table="cnt_pages" id='id'>
+                <subtitle texttype="text">Modifica (test Grapes)</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" action="add" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>testgrapes</function>
+            </section>
+            <section name="gallery" table="gallery" id='id'>
+                <subtitle texttype="label">_ACTION_GALLERY</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printGallery</function>
+            </section>
+            <section name="attachments">
+                <subtitle texttype="label">_ACTION_ATTACHMENTS</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printAttach</function>
+            </section>
+            <section name="forms">
+                <subtitle texttype="label">_ACTION_FORMS</subtitle>
+                <buttons>
+                    <button buttontype="function" class="success" classname="forms" action="exportSubscribers&amp;table=pages" texttype="label" params="id">_ACTION_EXPORT_SUBS</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printSubForm</function>
+            </section>
+        </sections>
+    </module>
+</modules>

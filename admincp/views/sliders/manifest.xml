@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="sliders.class.php">Sliders</controller>
+        <view file="sliders.view.php"></view>
+        <sections>
+            <section name="default" table="sliders">
+                <info required="false" texttype="label">_IMG_LARGE_DIM</info>
+                <subtitle texttype="label">_SLIDERS</subtitle>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printSlider</function>
+            </section>
+        </sections>
+    </module>
+</modules>

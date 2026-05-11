@@ -1,0 +1,55 @@
+/* Progressbar */
+#loading_progress {
+	position: fixed;
+	top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    display: none;
+}
+
+#loading_progress .progress-form {
+    height: 30px;
+    border-radius: 0px !important;
+}
+
+#loading_progress .progress-form .progress-bar {
+    height: 30px;
+}
+
+/* loading Overlay */
+#loading_overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	z-index: 9998;
+}
+
+#loading_overlay .loading_message {
+	padding: 0;
+	line-height: 25px;
+	height: 25px;
+	position: absolute;
+	top: 50%;
+    left: 50%;
+	width: 75px;
+	margin-left: -37px;
+	text-align: center;
+	color: #333;
+	font-weight: bold;
+}
+.bkg_login {
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	overflow: hidden;
+	z-index: -1;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;	
+}

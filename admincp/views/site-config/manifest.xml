@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="core.class.php">Core</controller>
+        <view file="site-config.view.php"></view>
+        <sections>
+            <section name="default" table="site_settings">
+                <subtitle texttype="string">Configurazione Sito</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printConfig</function>
+            </section>
+        </sections>
+    </module>
+</modules>

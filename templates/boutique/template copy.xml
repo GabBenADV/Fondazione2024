@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+    <backend>   
+        <control type="color" name="color" label="Colore della sezione"></control>
+        <slots>
+            <slot name="Copertina" fixedcontent="true">
+                <controls>
+                    <control type="options" name="cover-options" label="Contenuto">
+                        <option name="opt-cover" label="Immagine">
+                            <control type="image" name="cover" label="Immagine di copertina">
+                                <param name="width">800</param>
+                                <param name="height">600</param>
+                            </control>
+                            <control type="text" name="link" label="Link"></control>
+                        </option>
+                        <option name="opt-virtualtour" label="Tour virtuale">
+                            <control type="iframe" name="virtualtour" label="Link del tour virtuale"></control> 
+                        </option>
+                    </control> 
+                </controls>
+            </slot>
+            <slot name="Testo" fixedcontent="true">
+                <controls>
+                    <control type="tinymce" name="body" label="Testo centrale"></control>
+                    <control type="image" name="background" label="Immagine di background">
+                        <param name="width">800</param>
+                        <param name="height">600</param>
+                    </control>
+                </controls>
+            </slot>
+            <slot name="Immagini laterali" fixedcontent="true">
+                <controls>
+                    <control type="image" name="image1" label="Immagine 1">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                    <control type="image" name="image2" label="Immagine 2">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                    <control type="image" name="image3" label="Immagine 3">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                </controls>
+            </slot>
+        </slots>
+    </backend>
+    <frontend>
+        <htmlSource>
+        <![CDATA[
+        <div class="page-section" id="[BLOCKTITLEID]" style="background-color:[color]">
+            <div class="row clearfix mx-0">
+
+                <div class="col-lg-6 col-sm-7 center p-0 vertical-middle">
+                    <a href="[link]">
+                        <img src="[cover]" alt="" data-animate="fadeInLeft" data-delay="100" style="width: 100%; height: 100%">
+                    </a>
+                </div>
+
+                <div class="col-lg-4 col-sm-5 vertical-middle">
+                    <div class="emphasis-title mb-0" data-animate="fadeIn" data-delay="200">
+                        <h2 style="font-size: 42px;" class="font-body ls1 font-weight-normal text-uppercase mb-2">[BLOCKTITLE]</h2>
+                    </div>
+                    <p style="color: #FFFFFF;" class="lead" data-animate="fadeIn" data-delay="300">[body]</p>
+                </div>
+                
+                <div class="col-lg-2 p-0 d-block d-sm-none d-lg-block">
+                    <div class="vertical-middle">
+                        <img src="[image1]" class="img-responsive mb-3" alt="" data-animate="fadeIn" data-delay="400">
+                        <img src="[image2]" class="img-responsive mb-3" alt="" data-animate="fadeIn" data-delay="500">
+                        <img src="[image3]" class="img-responsive mb-3 " alt="" data-animate="fadeIn" data-delay="600">
+                    </div>
+                </div>
+
+            </div>
+            <div class="row d-none d-sm-flex d-lg-none mt-3">
+                <div class="col-4">
+                    <img src="[image1]" class="img-responsive mb-3" alt="">
+                </div>
+                <div class="col-4">
+                    <img src="[image2]" class="img-responsive mb-3" alt="">
+                </div>
+                <div class="col-4">
+                    <img src="[image3]" class="img-responsive mb-3" alt="">
+                </div>
+            </div>
+            <div class="pb-5 d-block d-sm-none"></div>
+            
+        </div>
+        ]]>
+        </htmlSource>
+    </frontend>
+</template>

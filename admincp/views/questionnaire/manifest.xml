@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name='default'>
+        <title texttype="string">Questionario</title>
+        <controller file="questionnaire.class.php">Tabletest</controller>
+        <view file="questionnaire.view.php"></view>
+        <sections>
+            <section name="default">
+                <info required="true" texttype="string">Questa è una vista di test per verificare il corretto funzionamento del manifest.</info>
+                <subtitle texttype="string">Lista domande</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="string">Aggiungi</button>
+                    <!--<button buttontype="function" class="success" action="Esporta" texttype="string" params="id|io">Esempio funzione richiamata, con paramtri in get </button>
+					<button buttontype="external" class="primary empty_table" link="javascript:void(0);" texttype="string">Svuota Tabella</button>
+                    <button buttontype="external" class="primary empty_table" link="javascript:void(0);" texttype="string">Esempio funzione richiamata, da implementare con js</button>-->
+                </buttons>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <info required="true" texttype="string">Questa è una vista di test per verificare il funzionamento dell'inserimento form.</info>
+                <subtitle texttype="string">Aggiungi domanda</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="string">Indietro</button>
+                </buttons>
+                <function>printAdd</function>
+            </section>
+            <section name="edit">
+                <info required="false" texttype="string">Questa è una vista di test per verificare il funzionamento della modifica form.</info>
+                <subtitle texttype="string">Modifica domanda</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="string">Indietro</button>
+                </buttons>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+</modules>

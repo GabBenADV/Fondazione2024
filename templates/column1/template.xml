@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+    <backend>
+        <slots>
+            <slot name="Colonna 1" fixedcontent="false">
+                
+            </slot>
+        </slots>
+    </backend>
+    <frontend>
+        <htmlSource>
+        <![CDATA[
+        <div class="page-section" id="[BLOCKTITLEID]" style="background-color:[color]">
+            <div class="row clearfix mx-0">
+
+                <div class="col-lg-6 col-sm-7 center p-0 vertical-middle">
+                    <a href="[link]">
+                        <img src="[cover]" alt="" data-animate="fadeInLeft" data-delay="100" style="width: 100%; height: 100%">
+                    </a>
+                </div>
+
+                <div class="col-lg-4 col-sm-5 vertical-middle">
+                    <div class="emphasis-title mb-0" data-animate="fadeIn" data-delay="200">
+                        <h2 style="font-size: 42px;" class="font-body ls1 font-weight-normal text-uppercase mb-2">[BLOCKTITLE]</h2>
+                    </div>
+                    <p style="color: #FFFFFF;" class="lead" data-animate="fadeIn" data-delay="300">[body]</p>
+                </div>
+                
+                <div class="col-lg-2 p-0 d-block d-sm-none d-lg-block">
+                    <div class="vertical-middle">
+                        <img src="[image1]" class="img-responsive mb-3" alt="" data-animate="fadeIn" data-delay="400">
+                        <img src="[image2]" class="img-responsive mb-3" alt="" data-animate="fadeIn" data-delay="500">
+                        <img src="[image3]" class="img-responsive mb-3 " alt="" data-animate="fadeIn" data-delay="600">
+                    </div>
+                </div>
+
+            </div>
+            <div class="row d-none d-sm-flex d-lg-none mt-3">
+                <div class="col-4">
+                    <img src="[image1]" class="img-responsive mb-3" alt="">
+                </div>
+                <div class="col-4">
+                    <img src="[image2]" class="img-responsive mb-3" alt="">
+                </div>
+                <div class="col-4">
+                    <img src="[image3]" class="img-responsive mb-3" alt="">
+                </div>
+            </div>
+            <div class="pb-5 d-block d-sm-none"></div>
+            
+        </div>
+        ]]>
+        </htmlSource>
+    </frontend>
+</template>

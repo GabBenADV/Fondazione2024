@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+    <backend>
+        <control type="color" name="color" label="Colore della sezione"></control>
+        <slots>
+            <slot name="Contenuto Sinistra" fixedcontent="true">
+                <controls>
+                    <control type="options" name="cover-optionsSx" label="Contenuto">
+                        <option name="opt-cover" label="Immagine">
+                            <control type="image" name="coverSx" label="Immagine di copertina">
+                                <param name="width">800</param>
+                                <param name="height">600</param>
+                            </control>
+                            <control type="text" name="linkSx" label="Link"></control>
+                        </option>
+                        <option name="opt-virtualtour" label="Tour virtuale">
+                            <control type="iframe" name="virtualtourSx" label="Link del tour virtuale"></control>
+                        </option>
+                        <option name="opt-tinymce" label="Testo">
+                            <control type="tinymce" name="bodySx" label="Contenuto"></control>
+                            <control type="select" name="docsSx" label="Documenti Correlati">
+                                <param name="multiple">true</param>
+                                <param name="where">d.active=1 AND v.active=1 AND d.isManageable=1</param>
+                                <param name="from">doc_docs d JOIN doc_versions v ON v.fk_doc_id=d.id</param>
+                                <param name="key">fk_doc_id</param>
+                                <param name="val">title</param>
+                            </control>
+                        </option>
+                    </control>
+                </controls>
+            </slot>
+            <slot name="Contenuto Destra" fixedcontent="true">
+                <controls>
+                    <control type="options" name="cover-optionsDx" label="Contenuto">
+                        <option name="opt-cover" label="Immagine">
+                            <control type="image" name="coverDx" label="Immagine di copertina">
+                                <param name="width">800</param>
+                                <param name="height">600</param>
+                            </control>
+                            <control type="text" name="linkDx" label="Link"></control>
+                        </option>
+                        <option name="opt-virtualtour" label="Tour virtuale">
+                            <control type="iframe" name="virtualtourDx" label="Link del tour virtuale"></control>
+                        </option>
+                        <option name="opt-tinymce" label="Testo">
+                            <control type="tinymce" name="bodyDx" label="Contenuto"></control>
+                            <control type="select" name="docsDx" label="Documenti Correlati">
+                                <param name="multiple">true</param>
+                                <param name="where">d.active=1 AND v.active=1 AND d.isManageable=1</param>
+                                <param name="from">doc_docs d JOIN doc_versions v ON v.fk_doc_id=d.id</param>
+                                <param name="key">fk_doc_id</param>
+                                <param name="val">title</param>
+                            </control>
+                        </option>
+                    </control>
+                </controls>
+            </slot>
+        </slots>
+    </backend>
+    <frontend></frontend>
+</template>

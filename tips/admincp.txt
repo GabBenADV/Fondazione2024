@@ -1,0 +1,5 @@
+Admincp 3
+
+Il sistema principale di admincp3 si formula appieno nella classe Admincp (admincp.class.php).
+Nel costruttore viene inizializzata la lingua e vine ecaricato successivamente il file manifest,
+questo file, è associato alle view di admincp e permette di definire i vari componenti della pagina

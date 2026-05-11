@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name='default'>
+        <controller file="langs.class.php">Langs</controller>
+        <view file="langs.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_LANGS_LIST</subtitle>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+        </sections>
+    </module>
+</modules>

@@ -1,0 +1,2 @@
+
+Le view di admincp hanno un corpo centrale che è la classe admincp.class 

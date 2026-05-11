@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="admincpconf.class.php">AdmincpConf</controller>
+        <view file="admincp-config.view.php"></view>
+        <sections>
+            <section name="default" table="be_settings">
+                <subtitle texttype="label">_ADMINCP_CONF</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="manageMenus" texttype="label">_ADMINCP_MENU_MANAGER</button>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdminCPConfig</function>
+            </section>
+            <section name="manageMenus" table="be_menus_new">
+                <subtitle texttype="label">_ADMINCP_MENU_MANAGER</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="success" action="addParent" texttype="label">_ADD_PARENT</button>
+                    <button buttontype="internal" class="primary" action="default" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printManageMenus</function>
+            </section>
+            <section name="addParent" table="be_menus_new">
+                <subtitle texttype="label">_ADD_PARENT</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="manageMenus" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printAddParent</function>
+            </section>
+        </sections>
+    </module>
+</modules>

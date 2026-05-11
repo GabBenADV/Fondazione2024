@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="security.class.php">Security</controller>
+        <view file="logs.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_LOGS</subtitle>
+                <buttons>
+                    <button buttontype="function" class="success" classname='security' action="exportLog" texttype="label">_ACTION_EXPORT_LOGS</button>
+                    <button buttontype="external" class="primary empty_table" link="javascript:void(0);" texttype="label">_EMPTY_TABLE</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+        </sections>
+    </module>
+</modules>

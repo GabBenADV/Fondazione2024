@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+    <backend>   
+        <control type="color" name="color" label="Colore della sezione"></control>
+        <slots>
+            <slot name="Copertina" fixedcontent="true">
+                <controls>
+                    <control type="options" name="cover-options" label="Contenuto">
+                        <option name="opt-cover" label="Immagine">
+                            <control type="image" name="cover" label="Immagine di copertina">
+                                <param name="width">800</param>
+                                <param name="height">600</param>
+                            </control>
+                            <control type="text" name="link" label="Link"></control>
+                        </option>
+                        <option name="opt-virtualtour" label="Tour virtuale">
+                            <control type="iframe" name="virtualtour" label="Link del tour virtuale"></control> 
+                        </option>
+                    </control> 
+                </controls>
+            </slot>
+            <slot name="Testo" fixedcontent="true">
+                <controls>
+                    <control type="tinymce" name="body" label="Testo centrale"></control>
+                    <control type="image" name="background" label="Immagine di background">
+                        <param name="width">2000</param>
+                        <param name="height">600</param>
+                    </control>
+                </controls>
+            </slot>
+            <slot name="Immagini laterali" fixedcontent="true">
+                <controls>
+                    <control type="image" name="image1" label="Immagine 1">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                    <control type="image" name="image2" label="Immagine 2">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                    <control type="image" name="image3" label="Immagine 3">
+                        <param name="width">400</param>
+                        <param name="height">250</param>
+                    </control>
+                </controls>
+            </slot>
+        </slots>
+    </backend>
+    <frontend></frontend>
+</template>

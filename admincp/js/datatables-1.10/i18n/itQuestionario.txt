@@ -1,0 +1,17 @@
+{
+	"sProcessing":   "Caricamento...",
+	"sLengthMenu":   "Visualizza _MENU_ elementi",
+	"sZeroRecords":  "Nessun record trovato.",
+	"sInfo":         "Domanda _START_ di _TOTAL_",
+	"sInfoEmpty":    "Domanda 0 di 0",
+	"sInfoFiltered": "(filtrati da _MAX_ elementi totali)",
+	"sInfoPostFix":  "",
+	"sSearch":       "Cerca:",
+	"sUrl":          "",
+	"oPaginate": {
+		"sFirst":    "Inizio",
+		"sPrevious": "Precedente",
+		"sNext":     "Successivo",
+		"sLast":     "Fine"
+	}
+}

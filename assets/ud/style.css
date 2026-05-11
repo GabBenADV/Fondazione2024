@@ -1,0 +1,20 @@
+html,body{margin:0;padding:0}
+body{text-align:center;font-family:Maven Pro, Arial, Helvetica, sans-serif;background-image:url(bg.png);background-repeat:repeat}
+h1{font-size:40px;letter-spacing:2px;font-weight:600;margin:0;padding:0;margin-top:45px}
+#wrap{background-image:url(header-bg.png);background-repeat:repeat-x;background-position:left top}
+h2.subtitle{margin-top:0;margin-bottom:40px;font-weight:400}
+#container{width:545px;color:#888;margin-right:auto;margin-left:auto;text-shadow:1px 1px 0 #fff;position:relative;text-align:left;padding-top:15px}
+#dashboard{margin-right:auto;margin-left:auto}
+.dash{width:104px;height:90px;position:relative;background-image:url(caunter.png);background-repeat:no-repeat;display:inline-block}
+.dash .digit{font-size:50px;font-weight:700;float:left;width:35px;text-align:center;font-family:Maven Pro, "Trebuchet MS", Arial, Helvetica, sans-serif;position:relative;left:15px;top:5px}
+.dash_title{position:absolute;display:block;bottom:5px;right:0;font-size:9pt;text-transform:uppercase;letter-spacing:2px;text-align:center;width:104px;font-family:Maven Pro;font-weight:600}
+.info-box{border:1px solid #A4A4A4;background-color:#FFF;font-size:13px;line-height:1.5em;margin-top:15px;color:#787878;box-shadow:0 0 1px 1px rgba(0,0,0,0.1);padding:1px}
+.info-box .inner{padding:10px;
+background:#eeeeee;
+background:-moz-linear-gradient(top, #eeeeee 0%, #e5e5e5 100%);
+background:-webkit-gradient(linear, left top, left bottom, color-stop(0%,#eeeeee), color-stop(100%,#e5e5e5));
+background:-webkit-linear-gradient(top, #eeeeee 0%,#e5e5e5 100%);
+background:-o-linear-gradient(top, #eeeeee 0%,#e5e5e5 100%);
+background:-ms-linear-gradient(top, #eeeeee 0%,#e5e5e5 100%);
+filter:progid:DXImageTransform.Microsoft.gradient( startColorstr='#eeeeee', endColorstr='#e5e5e5',GradientType=0 );
+background:linear-gradient(top, #eeeeee 0%,#e5e5e5 100%);}

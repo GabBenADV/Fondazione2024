@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="locks.class.php">Locks</controller>
+        <view file="locks.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="string">Blocchi Applicativi</subtitle>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+        </sections>
+    </module>
+</modules>

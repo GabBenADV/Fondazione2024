@@ -1,0 +1,125 @@
+# Options:
+# -MultiViews: Turns off multiviews so it doesn't interfer with our rewrite rules
+# -Indexes: Stop directory listings
+# +FollowSymlinks: Let out rewrite rules work
+
+#PER PRODUZIONE
+#Options -MultiViews -Indexes +FollowSymlinks
+#php_value session.cookie_httponly 1
+#php_value session.cookie_secure 1
+
+<IfModule mod_security.c>
+	# Turn off mod_security filtering.
+	# SecFilterEngine Off
+
+	# The below probably isn't needed, but better safe than sorry.
+	SecFilterScanPOST Off
+</IfModule>
+
+<IfModule mod_headers.c>
+	# X-Frame-Options
+	Header set X-Frame-Options "SAMEORIGIN"
+	# X-XSS-Protection
+	Header set X-XSS-Protection "1; mode=block"
+	
+	Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
+	Header set Referrer-Policy "strict-origin"
+	# Header set Content-Security-Policy "default-src https://events.schneider-electric.it/ https://events.schneider-electric.it/e-promo/; script-src 'self'; style-src 'self'"
+</IfModule>
+
+ErrorDocument 404 /it/404
+
+<IfModule mod_php5.c>
+	php_value register_globals 0
+	php_value magic_quotes_gpc 0
+	php_value session.auto_start 0
+	php_value safe_mode 0
+</IfModule>
+
+<IfModule sapi_apache2.c>
+	php_value register_globals 0
+	php_value magic_quotes_gpc 0
+	php_value session.auto_start 0
+	php_value safe_mode 0
+</IfModule>
+
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+
+	RewriteBase /
+	RewriteRule ^admincp - [L,NC] 
+
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule /?^it/([A-Za-z0-9-/_]+)?$ index.php?lang=it&pagename=$1 [QSA,L]
+	RewriteRule /?^en/([A-Za-z0-9-/_]+)?$ index.php?lang=en&pagename=$1 [QSA,L]
+	RewriteRule /?^de/([A-Za-z0-9-/_]+)?$ index.php?lang=de&pagename=$1 [QSA,L]
+
+	RewriteRule /?^it/$ index.php?lang=it [QSA,L]
+	RewriteRule /?^en/$ index.php?lang=en [QSA,L]
+	RewriteRule /?^de/$ index.php?lang=de [QSA,L]
+
+	RewriteRule ^offline.html?$ offline.html [QSA,L]
+	RewriteRule ^([A-Za-z0-9-/_]+)?$ index.php?pagename=$1 [QSA,L]
+	
+	#RewriteRule /uploads/(.*)$ http://admincp3.dev.adverteaser.com/downloads/$1 [P]
+	
+</IfModule>
+
+<IfModule mod_deflate.c>
+	# Compress HTML, CSS, JavaScript, Text, XML and fonts
+	AddType image/svg+xml .svg
+	AddType text/plain obj fbx mtl glb gltf
+	AddOutputFilterByType DEFLATE application/javascript
+	AddOutputFilterByType DEFLATE application/rss+xml
+	AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+	AddOutputFilterByType DEFLATE application/x-font
+	AddOutputFilterByType DEFLATE application/x-font-opentype
+	AddOutputFilterByType DEFLATE application/x-font-otf
+	AddOutputFilterByType DEFLATE application/x-font-truetype
+	AddOutputFilterByType DEFLATE application/x-font-ttf
+	AddOutputFilterByType DEFLATE application/x-javascript
+	AddOutputFilterByType DEFLATE application/xhtml+xml
+	AddOutputFilterByType DEFLATE application/xml
+	AddOutputFilterByType DEFLATE font/opentype
+	AddOutputFilterByType DEFLATE font/otf
+	AddOutputFilterByType DEFLATE font/ttf
+	AddOutputFilterByType DEFLATE image/svg+xml
+	AddOutputFilterByType DEFLATE image/x-icon
+	AddOutputFilterByType DEFLATE text/css
+	AddOutputFilterByType DEFLATE text/html
+	AddOutputFilterByType DEFLATE text/javascript
+	AddOutputFilterByType DEFLATE text/plain
+	AddOutputFilterByType DEFLATE text/xml
+	# Remove browser bugs (only needed for really old browsers)
+	BrowserMatch ^Mozilla/4 gzip-only-text/html
+	BrowserMatch ^Mozilla/4\.0[678] no-gzip
+	BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+	Header append Vary User-Agent
+</IfModule>
+
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresDefault A604800
+	#ExpiresByType image/x-icon A29030400
+	#ExpiresByType application/pdf A2419200
+	ExpiresByType image/gif A2419200
+	ExpiresByType image/png A9676800
+	ExpiresByType image/jpg A2419200
+	ExpiresByType image/jpeg A2419200
+	ExpiresByType text/css A604800
+	ExpiresByType application/x-javascript A604800
+	ExpiresByType text/javascript A604800
+	#ExpiresByType text/plain A216000
+	#ExpiresByType text/html A300
+	<FilesMatch "\.(pl|php|cgi|spl|scgi|fcgi)$">
+		ExpiresActive Off
+	</FilesMatch>
+</IfModule>
+
+
+#php_value xdebug.remote_host 192.168.1.205
+#php_value xdebug.remote_enable 1
+#php_value xdebug.show_exception_trace 1
+#php_value xdebug.remote_mode req
+

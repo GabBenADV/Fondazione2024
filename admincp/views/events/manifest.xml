@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <controller file="events.class.php">Events</controller>
+        <view file="events.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_EVENTS_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="events" id="id">
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+            <section name="attachments">
+                <subtitle texttype="label">_ACTION_ATTACHMENTS</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                    <component>tables</component>
+                </components>
+                <function>printAttach</function>
+            </section>
+            <section name="gallery" table="gallery" id='id'>
+                <subtitle texttype="label">_ACTION_GALLERY</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printGallery</function>
+            </section>
+        </sections>
+    </module>
+    <module name="dates">
+        <controller file="dates.class.php">Dates</controller>
+        <view file="events.dates.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_EVENTS_DATES_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label" params="event_id">_ADD</button>
+                    <button buttontype="external" class="secondary" link="index.php?do=events" texttype="label" >_BACK</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label" params="event_id">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="events_dates" id="date_id">
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" params="event_id" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label" params="event_id">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+    <module name="subscribers">
+        <controller file="subscribers.class.php">Subscribers</controller>
+        <view file="events.subscribers.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_EVENTS_SUBSCRIBERS_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label" params="event_id">_ADD</button>
+                    <button buttontype="function" class="success" action="exportSubscribers" texttype="label" params="event_id">_ACTION_EXPORT_SUBS</button>
+                    <button buttontype="external" class="secondary" link="index.php?do=events" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="dateSubscriber">
+                <subtitle texttype="label">_EVENTS_SUBSCRIBERS_DATES_LIST</subtitle>
+                <buttons>
+                    <button buttontype="function" class="success" action="exportDateSubscribers" texttype="label" params="date_id">_ACTION_EXPORT_SUBS</button>
+                    <button buttontype="external" class="secondary" link="index.php?do=events&amp;module=dates" texttype="label" params="event_id">_BACK</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printFromDateList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label" params="event_id">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="events_subscribers" id="subscr_id">
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" params="event_id" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label" params="event_id">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+</modules>

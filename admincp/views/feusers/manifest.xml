@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <title texttype="label"></title>
+        <controller file="feusers.class.php">Feusers</controller>
+        <view file="feusers.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_USERS_FE_LIST</subtitle>
+                <buttons>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="function" class="success" action="exportUsers" texttype="label">_ACTION_EXPORT_USERS</button>
+                </buttons>
+                <components>
+                    <component>tables</component>
+                </components>
+                <function>printList</function>
+            </section>
+            <section name="add">
+                <subtitle texttype="label">_ADD</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printAdd</function>
+            </section>
+            <section name="edit" table="feusers" id='id'>
+                <subtitle texttype="label">_ACTION_EDIT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="internal" class="primary" action="add" texttype="label">_ADD</button>
+                    <button buttontype="internal" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+</modules>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modules>
+    <module name="default">
+        <title texttype="string"></title>
+        <controller file="users.class.php">Users</controller>
+        <view file="profile.view.php"></view>
+        <sections>
+            <section name="default">
+                <subtitle texttype="label">_ACCOUNT</subtitle>
+                <buttons>
+                    <button buttontype="form" class="success" texttype="label">_ACTION_UPDATE</button>
+                    <button buttontype="external" link="index.php" class="secondary" texttype="label">_BACK</button>
+                </buttons>
+                <components>
+                    <component>forms</component>
+                </components>
+                <function>printEdit</function>
+            </section>
+        </sections>
+    </module>
+</modules>
